@@ -17,8 +17,8 @@
   "scripts": {
     "build": "tsdown && cp src/mod.css dist/mod.css",
     "lint": "tsc --noEmit && knip && oxlint src scripts",
-    "format": "oxfmt --write src",
-    "format:check": "oxfmt --check src",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
     "ci:version": "changeset version && bun run build && bun scripts/sync-version.ts && oxfmt --write theme.json && git add .",
     "ci:publish": "changeset publish"
   },
