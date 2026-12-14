@@ -30,7 +30,7 @@
     "@changesets/cli": "^3.0.3",
     "@robot-inventor/oxlint-config": "^2.0.0",
     "@robot-inventor/tsconfig-base": "^7.2.0",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "knip": "^6.43.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.89.0",
