@@ -6,7 +6,6 @@ import {
     type Tab,
     type TabsProgressListener
 } from "./shared";
-// oxlint-disable-next-line roboin/logical-newline
 import { MODE_DRAWS, resolvePreset } from "thinking-orbs/engine";
 import { clearCompletionDot, onTabSelect, showCompletionDot } from "./completion";
 import { clearProgressTitle, updateProgressTitle } from "./progress-title";
